@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Weltraum demo starten",
+            "request": "launch",
+            "mainClass": "Main",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/GLOOP_4.5_Windows/lib/GLOOP.jar",
+                "${workspaceFolder}/GLOOP_4.5_Windows/lib/jogl-all.jar",
+                "${workspaceFolder}/GLOOP_4.5_Windows/lib/gluegen-rt.jar",
+                "${workspaceFolder}/GLOOP_4.5_Windows/lib/jogl-all-natives-windows-amd64.jar",
+                "${workspaceFolder}/GLOOP_4.5_Windows/lib/gluegen-rt-natives-windows-amd64.jar"
+            ]
+        }
+    ]
+}

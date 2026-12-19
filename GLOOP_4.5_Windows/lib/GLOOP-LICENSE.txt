@@ -1,0 +1,7 @@
+GLOOP (Graphics Library for Object-Oriented Programming). 
+---------------------------------------------------------
+
+Autor (Copyright): Volker Quade, volker.e.quade@gmail.com
+Version: 4.50, Mai 2026
+
+Die Bibliothek GLOOP darf zu Unterrichtszwecken an Schulen kostenfrei genutzt werden. 
