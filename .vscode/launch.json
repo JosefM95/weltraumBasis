@@ -6,6 +6,7 @@
             "name": "Weltraum demo starten",
             "request": "launch",
             "mainClass": "Main",
+            "vmArgs": "-Djogl.disable.blacklist=true -Djogl.disable.opengles=true -Dsun.java2d.opengl=true",
             "classPaths": [
                 "${workspaceFolder}/bin",
                 "${workspaceFolder}/GLOOP_4.5_Windows/lib/GLOOP.jar",
